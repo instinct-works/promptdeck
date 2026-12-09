@@ -49,6 +49,24 @@ jobs:
           sha256sum out/*.apk > out/sha256.txt
           cat out/sha256.txt
 
+      - name: Verify the APK has no network permission
+        run: |
+          set -euo pipefail
+          APK="out/PromptDeck-${GITHUB_REF_NAME}.apk"
+          ls -l "$APK"
+          sha256sum "$APK"
+          AAPT="$(ls "$ANDROID_HOME"/build-tools/*/aapt | sort -V | tail -n1)"
+          "$AAPT" dump permissions "$APK" | tee /tmp/perms.txt
+          if grep -q 'android.permission.INTERNET' /tmp/perms.txt; then
+            echo 'FAIL: INTERNET permission present'
+            exit 1
+          fi
+          if grep -q 'android.permission.ACCESS_NETWORK_STATE' /tmp/perms.txt; then
+            echo 'FAIL: ACCESS_NETWORK_STATE permission present'
+            exit 1
+          fi
+          echo 'OK: no network permissions'
+
       - uses: actions/upload-artifact@v4
         with:
           name: PromptDeck-apk
