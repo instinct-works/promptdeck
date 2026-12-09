@@ -1,0 +1,8 @@
+{
+  "appId": "com.promptdeck.app",
+  "appName": "PromptDeck",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}

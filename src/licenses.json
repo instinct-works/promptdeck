@@ -1,0 +1,142 @@
+[
+  {
+    "name": "@capacitor/android",
+    "version": "9.1.1",
+    "license": "MIT"
+  },
+  {
+    "name": "@capacitor/app",
+    "version": "9.0.2",
+    "license": "MIT"
+  },
+  {
+    "name": "@capacitor/cli",
+    "version": "8.6.3",
+    "license": "MIT"
+  },
+  {
+    "name": "@capacitor/clipboard",
+    "version": "9.0.2",
+    "license": "MIT"
+  },
+  {
+    "name": "@capacitor/core",
+    "version": "9.1.1",
+    "license": "MIT"
+  },
+  {
+    "name": "@capacitor/filesystem",
+    "version": "9.0.0",
+    "license": "MIT"
+  },
+  {
+    "name": "@capacitor/haptics",
+    "version": "9.0.0",
+    "license": "MIT"
+  },
+  {
+    "name": "@capacitor/preferences",
+    "version": "9.0.2",
+    "license": "MIT"
+  },
+  {
+    "name": "@capacitor/share",
+    "version": "9.0.2",
+    "license": "MIT"
+  },
+  {
+    "name": "@capacitor/status-bar",
+    "version": "9.0.2",
+    "license": "MIT"
+  },
+  {
+    "name": "@fontsource-variable/inter",
+    "version": "5.3.1",
+    "license": "OFL-1.1"
+  },
+  {
+    "name": "@fontsource/cairo",
+    "version": "5.3.1",
+    "license": "OFL-1.1"
+  },
+  {
+    "name": "@types/react",
+    "version": "19.3.3",
+    "license": "MIT"
+  },
+  {
+    "name": "@types/react-dom",
+    "version": "19.3.0",
+    "license": "MIT"
+  },
+  {
+    "name": "@vitejs/plugin-react",
+    "version": "6.3.1",
+    "license": "MIT"
+  },
+  {
+    "name": "@vladmandic/face-api",
+    "version": "1.7.15",
+    "license": "MIT"
+  },
+  {
+    "name": "i18next",
+    "version": "27.2.11",
+    "license": "MIT"
+  },
+  {
+    "name": "jsdom",
+    "version": "31.0.1",
+    "license": "MIT"
+  },
+  {
+    "name": "lucide-react",
+    "version": "1.89.0",
+    "license": "ISC"
+  },
+  {
+    "name": "motion",
+    "version": "15.0.2",
+    "license": "MIT"
+  },
+  {
+    "name": "puppeteer-core",
+    "version": "26.0.0",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "react",
+    "version": "19.3.1",
+    "license": "MIT"
+  },
+  {
+    "name": "react-dom",
+    "version": "19.3.1",
+    "license": "MIT"
+  },
+  {
+    "name": "react-i18next",
+    "version": "18.0.3",
+    "license": "MIT"
+  },
+  {
+    "name": "typescript",
+    "version": "7.0.2",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "vite",
+    "version": "8.4.2",
+    "license": "MIT"
+  },
+  {
+    "name": "vitest",
+    "version": "5.1.2",
+    "license": "MIT"
+  },
+  {
+    "name": "zustand",
+    "version": "5.1.0",
+    "license": "MIT"
+  }
+]

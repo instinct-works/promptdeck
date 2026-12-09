@@ -1,0 +1,13 @@
+CONTROL PANEL
+GAME: [game name]
+OUTFIT: KEEP  (GAME = the game's own cast in their outfits | KEEP = the original characters keep their outfits)
+GAME_CHARACTERS: ON  (turn on, or write the characters you want)
+ALLURING_EXPRESSION: OFF  (female characters only)
+CHARACTER_BODY_PHYSICS: OFF  (works only when GAME_CHARACTERS)
+COVER_ELEMENTS: OFF  (turn on, or write the extra elements you want)
+BODY_NOTES: [optional notes]
+
+Universal Game Cover
+One massive, detail-packed key-art painting with a large cast of characters arranged in a classic poster composition.
+Keep the palette locked across every part of the set.
+CHARACTER_BODY_PHYSICS = OFF: characters keep their own natural proportions and silhouettes.
